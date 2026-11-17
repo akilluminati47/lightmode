@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://akilluminati47.github.io/lightmode/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A530084%2C50%3A530084%2C100%3A530084&height=210&section=header&text=akilluminati47&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=YOUR%20BEST%20NIGHTMARE&descSize=18&descAlignY=55&animation=fadeIn" /></a>
+  <a href="https://akilluminati47-lightmode.pages.dev/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A530084%2C50%3A530084%2C100%3A530084&height=210&section=header&text=akilluminati47&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=YOUR%20BEST%20NIGHTMARE&descSize=18&descAlignY=55&animation=fadeIn" /></a>
 </p>
 
 <p align="center">
-  <a href="https://akilluminati47.github.io/lightmode/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=530084&center=true&vCenter=true&width=820&height=50&lines=developing+fun+and+chaos;full-stack+sorcery;breaking+things+and+building+darker;welcome+to+the+void;code+is+my+ritual" /></a>
+  <a href="https://akilluminati47-lightmode.pages.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=530084&center=true&vCenter=true&width=820&height=50&lines=developing+fun+and+chaos;full-stack+sorcery;breaking+things+and+building+darker;welcome+to+the+void;code+is+my+ritual" /></a>
 </p>
 
 <div align="center">
@@ -12,7 +12,7 @@
 
 </div>
 
-<p align="center"><a href="https://akilluminati47.pages.dev"><img src="https://img.shields.io/badge/Gallery-530084?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="https://github.com/akilluminati47"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+<p align="center"><a href="https://akilluminati47.pages.dev"><img src="https://img.shields.io/badge/Gallery-530084?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="https://gitlab.com/akilluminati247"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a></p>
 
 ---
 
@@ -263,11 +263,11 @@
 ## GitHub Analytics
 
 <p align="center">
-  <a href="https://akilluminati47.github.io/lightmode/"><img src="https://streak-stats.demolab.com/?user=akilluminati47&hide_border=false&background=FFFFFF&border=530084&stroke=530084&ring=530084&fire=530084&currStreakNum=530084&sideNums=530084&currStreakLabel=530084&sideLabels=24292F&dates=57606A" width="495" /></a>
+  <a href="https://akilluminati47-lightmode.pages.dev/"><img src="https://streak-stats.demolab.com/?user=akilluminati47&hide_border=false&background=FFFFFF&border=530084&stroke=530084&ring=530084&fire=530084&currStreakNum=530084&sideNums=530084&currStreakLabel=530084&sideLabels=24292F&dates=57606A" width="495" /></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akilluminati47/lightmode/output/snake.svg" />
+  <img src="https://gitlab.com/akilluminati247/lightmode/-/raw/output/snake.svg" />
 </p>
 
 ---
@@ -308,5 +308,5 @@ akilluminati47:
 </p>
 
 <p align="center">
-  <a href="https://akilluminati47.github.io/lightmode/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A530084%2C50%3A530084%2C100%3A530084&height=120&section=footer" /></a>
+  <a href="https://akilluminati47-lightmode.pages.dev/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A530084%2C50%3A530084%2C100%3A530084&height=120&section=footer" /></a>
 </p>
