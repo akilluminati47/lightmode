@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <a href="https://guns.lol/akilluminati47">
+  <a href="https://links.akilluminati47.pages.dev">
     <img src="demontime.gif" width="420" alt="666" />
   </a>
 </p>
